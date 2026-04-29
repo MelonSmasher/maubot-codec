@@ -1,0 +1,5 @@
+# Optional ACL: list of Matrix user IDs allowed to use these commands.
+# Empty list = anyone in a room with the bot. The codecs are pure
+# stdlib (no network), so the main reason to restrict is to keep the
+# bot's command surface tidy in shared rooms.
+allowed_users: []
